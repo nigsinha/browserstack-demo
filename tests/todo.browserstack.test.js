@@ -2,7 +2,7 @@ const { capabilitiesList } = require('../config/capabilities');
 const { createDriver, setSessionStatus } = require('../config/browserstackSession');
 const { TodoPage } = require('../pages/TodoPage');
 
-const APP_URL = process.env.APP_URL || 'http://localhost:8080';
+const APP_URL = process.env.APP_URL || 'https://browserstack-demo.onrender.com/';
 const TEST_TIMEOUT = 90000;
 
 /**
